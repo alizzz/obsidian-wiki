@@ -8,6 +8,11 @@ tags: [BPO, real-estate, manatee, palmetto, short-sale, foreclosure]
 
 # BPO - 8922 Founders Cir, Palmetto FL 34221
 
+| Property | Location |
+|---|---|
+| ![Front of 8922 Founders Cir\|280](https://photos.zillowstatic.com/fp/fa7ba487c257cb8fcc8af639d66d4295-cc_ft_384.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.508205,27.58364,-82.496205,27.59264&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.58814,-82.502205) |
+| Listing photo, Stellar MLS A4709339 via Zillow (remove before sharing) | Home is at the center; click for a pinned map. Map: Esri |
+
 MLS# A4709339 (Active, short sale) | Valuation date 2026-12-29 | Sold lookback 06/29/2026 - 12/29/2026 (6 months)
 
 Confidence tags: 🟢 primary source · 🟡 secondary or single source · 🔴 unverified
