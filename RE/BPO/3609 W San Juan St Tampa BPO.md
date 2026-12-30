@@ -10,7 +10,7 @@ tags: [BPO, real-estate, Tampa, Hillsborough, Virginia-Park, "33629"]
 
 | Front (MLS photo 1, remove before sharing) | Location |
 |---|---|
-| ![[3609 W San Juan St Tampa front.jpg\|280]] | [![Map](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.508103,27.913907,-82.496103,27.922907&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=3609+W+San+Juan+St+Tampa+FL+33629) |
+| ![Front of 3609 W San Juan St\|280](https://cdn.movewithmomentum.com/img/mls/stellar/3ce68dcc63da7645.jpg) | [![Map](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.508103,27.913907,-82.496103,27.922907&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=3609+W+San+Juan+St+Tampa+FL+33629) |
 
 MLS# TB8567866 (Active) | Valuation date 12/29/2026 | Sold lookback 6/29 - 12/29/2026 (6 months)
 
