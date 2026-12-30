@@ -12,10 +12,10 @@ tags:
 
 # BPO: 617 Folsom St S, St. Petersburg, FL 33707
 
-| Property | Location |
-|---|---|
+| Property                                                                                                       | Location                                                                                                                                                                                                                                                                                     |
+| -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ![Front of 617 Folsom St S\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/839/genMid.TB8538839_3.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.719203,27.759398,-82.707203,27.768398&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.763898,-82.713203) |
-| Listing photo, Stellar MLS TB8538839 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+| Listing photo, Stellar MLS TB8538839 via Redfin (remove before sharing)                                        | Address area is at the center; click to open Google Maps. Map: Esri                                                                                                                                                                                                                          |
 
 
 **MLS# TB8538839, Active** | Valuation date 2026-12-29 | Sold lookback 2026-06-29 to 2026-12-29 (6 months)
