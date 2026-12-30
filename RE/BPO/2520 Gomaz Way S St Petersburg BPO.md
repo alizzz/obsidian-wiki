@@ -15,6 +15,12 @@ tags:
 
 # BPO - 2520 Gomaz Way S, St Petersburg, FL 33712
 
+| Property | Location |
+|---|---|
+| ![Front of 2520 Gomaz Way S\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/700/genMid.TB8492700_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.674258,27.728708,-82.662258,27.737708&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.733208,-82.668258) |
+| Listing photo, Stellar MLS TB8492700 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# TB8492700 (Active, listed $1,295,000) | Valuation date 2026-12-19 | Sold lookback 2026-06-19 to 2026-12-19 (6 months) | Pinellas County, City of St. Petersburg | Prepared with the SWFL BPO method using public sources only (no Stellar Matrix or RPR sign-in this session)
 
 Method: [[SWFL BPO Skill]]

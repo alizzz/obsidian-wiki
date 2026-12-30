@@ -8,6 +8,12 @@ tags: [BPO, real-estate, tampa, hillsborough, 33629]
 
 # BPO - 3508 W Euclid Ave, Tampa 33629 | TB8548030 (Active) | Valuation 2026-12-29 | Sold lookback 6/29/2026 - 12/29/2026
 
+| Property | Location |
+|---|---|
+| ![Front of 3508 W Euclid Ave\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/030/genMid.TB8548030_0.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.507135,27.903924,-82.495135,27.912924&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.908424,-82.501135) |
+| Listing photo, Stellar MLS TB8548030 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 ## Executive summary
 
 **As-is value is $1,450,000** (range $1.40M - $1.52M, medium confidence), 3% under the $1,495,000 ask. An owner-occupant is by far the highest-paying buyer; investors top out near $1.0M or lower. The answer would change most if Selmon Expressway adjacency (visible in photos #52-53) matters more or less than the judgmental discount used here.

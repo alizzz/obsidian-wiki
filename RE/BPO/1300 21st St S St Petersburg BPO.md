@@ -8,6 +8,12 @@ tags: [BPO, real-estate, St-Petersburg, Pinellas, REO]
 
 # BPO - 1300 21st St S, St. Petersburg, FL 33712
 
+| Property | Location |
+|---|---|
+| ![Front of 1300 21st St S\|280](https://www.compass.com/m/0ee87c528f86a582402675201d0082d56a8e03aec5ebebe2303a15a3d9885d02/640x480.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.666873,27.753415,-82.654873,27.762415&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.757915,-82.660873) |
+| Listing photo, Stellar MLS TB8576886 via Compass (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# TB8576886 (Active, bank-owned, $99,900) | Valuation date 2026-12-29 | Sold lookback 2026-06-29 to 2026-12-29 (6 months)
 
 Related: [[Alex-Liss-SWFL-Investor-Profile]], [[SWFL STR Rules]]

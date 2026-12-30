@@ -14,6 +14,12 @@ tags:
 
 # BPO - 9210 25th St E, Parrish, FL 34219
 
+| Property | Location |
+|---|---|
+| ![Aerial of 9210 25th St E\|280](https://prd-pbgo-mls-photos.s3.amazonaws.com/mfr/properties/photos/A4713537_b743b8c4e2d410227f0d81361314931f.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.475863,27.531864,-82.463863,27.540864&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.536364,-82.469863) |
+| Aerial listing photo, Stellar MLS A4713537 via Coastal Properties Group (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# A4713537 (Active, $965,000, on market 11/18/2026, CDOM 39) | Valuation date 12/27/2026 | Unincorporated Manatee County | Sold lookback 6/27/2026-12/27/2026 (6 months)
 
 Method: [[SWFL BPO Skill]]

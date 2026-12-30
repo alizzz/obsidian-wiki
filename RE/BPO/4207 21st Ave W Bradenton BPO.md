@@ -8,6 +8,12 @@ tags: [BPO, bradenton, manatee, single-family, pool, REO, flood-zone-x]
 
 # BPO - 4207 21st Ave W, Bradenton FL 34205 | TB8533578 (Active) | Valuation 2026-12-29 | Sold lookback 2026-06-29 to 12-29 (6 months)
 
+| Property | Location |
+|---|---|
+| ![Front of 4207 21st Ave W\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/578/genMid.TB8533578_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.609731,27.476433,-82.597731,27.485433&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.480933,-82.603731) |
+| Listing photo, Stellar MLS TB8533578 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 ## Executive summary
 
 **As-is value $355,000 ($335,000-375,000), medium confidence.** The $359,000 list is about market for an owner-occupant and far above what an investor can pay. The biggest swing factor is the condition of the unseen systems (HVAC, water heater, under-slab drains, pool shell).

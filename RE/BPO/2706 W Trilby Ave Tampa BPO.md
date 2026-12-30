@@ -14,6 +14,12 @@ tags:
 
 # BPO - 2706 W Trilby Ave, Tampa, FL 33611 | MLS# TB8551375 (Active) | Valuation date 2026-12-20 | Sold lookback 2026-06-20 to 2026-12-20 (6 months)
 
+| Property | Location |
+|---|---|
+| ![Front of 2706 W Trilby Ave\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/375/genMid.TB8551375_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.492302,27.878195,-82.480302,27.887195&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.882695,-82.486302) |
+| Listing photo, Stellar MLS TB8551375 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 Method: [[SWFL BPO Skill]]
 
 ## Executive summary

@@ -14,8 +14,14 @@ tags:
 
 # BPO - 4543 26th Ave S, St. Petersburg, FL 33711 | MLS# TB8485765 (Active, $1,100,000) | Valuation date 2026-12-28 | Sold lookback 2026-06-28 to 2026-12-28 (6 months)
 
+| Property | Location |
+|---|---|
+| ![Front of 4543 26th Ave S\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/765/genMid.TB8485765_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.700915,27.740361,-82.688915,27.749361&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.744861,-82.694915) |
+| Listing photo, Stellar MLS TB8485765 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 Method: [[SWFL BPO Skill]]
-Auction 
+## Auction is 1/20/2027
 ## Executive summary
 
 **Bottom line:** As-is market value is **$1,000,000** (range $940,000-$1,080,000, medium-low confidence), paid by an owner-occupant and assuming clear title. The house is in **foreclosure: judgment $1,145,603, online auction January 20, 2027 at 10 AM**. The debt is above both my value and the ask, so a normal sale needs the lender's agreement.

@@ -8,6 +8,12 @@ tags: [BPO, real-estate, Tampa, Hillsborough]
 
 # BPO - 2721 N Royal Ct, Tampa 33602
 
+| Property | Location |
+|---|---|
+| ![Front of 2721 N Royal Ct\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/876/genMid.TB8549876_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.476422,27.964046,-82.464422,27.973046&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.968546,-82.470422) |
+| Listing photo, Stellar MLS TB8549876 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# TB8549876, Active | Valuation date 2026-12-29 | Sold lookback 2026-06-29 to 2026-12-29 (6 months)
 
 Related: [[Alex-Liss-SWFL-Investor-Profile]], [[SWFL STR Rules]]

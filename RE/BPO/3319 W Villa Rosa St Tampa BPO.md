@@ -8,6 +8,12 @@ tags: [BPO, real-estate, Tampa, Hillsborough]
 
 # BPO - 3319 W Villa Rosa St, Tampa, FL 33611
 
+| Property | Location |
+|---|---|
+| ![Front of 3319 W Villa Rosa St\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/130/genMid.TB8526130_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.506015,27.891198,-82.494015,27.900198&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.895698,-82.500015) |
+| Listing photo, Stellar MLS TB8526130 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS TB8526130 (Active) | Valuation date 2026-12-29 | Sold lookback 2026-06-29 to 2026-12-29 (6 months)
 
 Related: [[Alex-Liss-SWFL-Investor-Profile]], [[SWFL STR Rules]]

@@ -15,6 +15,12 @@ tags:
 
 # BPO - 114 W Davis Blvd, Tampa, FL 33606
 
+| Property | Location |
+|---|---|
+| ![Aerial of 114 W Davis Blvd\|280](https://photos.zillowstatic.com/fp/c33499e021a39c8653de299410547868-cc_ft_1536.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.463192,27.924359,-82.451192,27.933359&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.928859,-82.457192) |
+| Aerial listing photo, Stellar MLS TB8551950 via Zillow (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# TB8551950 (Active, listed $1,200,000, on market 2026-09-28, CDOM 83) | Valuation date 2026-12-20 | Hillsborough County, City of Tampa, Davis Islands | Sold lookback: 6 months for improved homes (2026-06-20 to 2026-12-20); **12 months for vacant-lot sales (2025-12-20 to 2026-12-20)** because lot sales are thin. This departs from the 6-month default and is disclosed here.
 
 Method: [[SWFL BPO Skill]]

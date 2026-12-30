@@ -13,6 +13,12 @@ tags:
 
 # BPO - 63 Mountain Rd, Burlington, MA 01803
 
+| Property | Location |
+|---|---|
+| ![Aerial of 63 Mountain Rd\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-71.184335,42.486125,-71.182735,42.487325&bboxSR=4326&imageSR=3857&size=400,338&format=jpg&f=image) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-71.189535,42.482225,-71.177535,42.491225&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=63+Mountain+Rd+Burlington+MA+01803) |
+| Esri aerial of the address area, not a property photo; the exact house is not marked | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 Valuation date 2026-12-18 | Purpose: owner's own home | Method: SWFL BPO structure adapted to MA public sources (no MLS PIN / RPR access) | Sold comps seen: 2026-09-25 to 2026-11-30 (about 3 months, not the 6-month default)
 
 Method: [[SWFL BPO Skill]]

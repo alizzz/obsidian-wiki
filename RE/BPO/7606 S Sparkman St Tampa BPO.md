@@ -14,6 +14,12 @@ tags:
 
 # BPO - 7606 S Sparkman St, Tampa, FL 33616 | MLS# TB8565924 (Active, $799,900) | Valuation date 2026-12-25 | Sold lookback 2026-06-25 to 2026-12-25 (6 months)
 
+| Property | Location |
+|---|---|
+| ![Front of 7606 S Sparkman St\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/924/genMid.TB8565924_0.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.530356,27.852130,-82.518356,27.861130&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.85663,-82.524356) |
+| Listing photo, Stellar MLS TB8565924 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 Method: [[SWFL BPO Skill]]
 
 ## Executive summary

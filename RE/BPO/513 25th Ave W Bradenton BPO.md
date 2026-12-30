@@ -14,6 +14,12 @@ tags:
 
 # BPO - 513 25th Ave W, Bradenton, FL 34205
 
+| Property | Location |
+|---|---|
+| ![Front of 513 25th Ave W\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/448/genMid.A4702448_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.573976,27.473060,-82.561976,27.482060&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.47756,-82.567976) |
+| Listing photo, Stellar MLS A4702448 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# A4702448 (Active, short sale, listed $219,900) | Valuation date 2026-12-27 | Sold lookback 2026-06-27 to 2026-12-27 (6 months) | Manatee County, City of Bradenton | Stellar Matrix, RPR, county and FEMA records pulled 2026-12-27 (Pacific)
 
 Method: [[SWFL BPO Skill]]

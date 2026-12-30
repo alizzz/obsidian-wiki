@@ -14,6 +14,12 @@ tags:
 
 # BPO - 3021 59th Ave S, St Petersburg, FL 33712
 
+| Property | Location |
+|---|---|
+| ![Front of 3021 59th Ave S\|280](https://ssl.cdn-redfin.com/photo/118/mbpaddedwide/345/genMid.TB8505345_1.jpg) | [![Location map\|280](https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/export?bbox=-82.679638,27.710026,-82.667638,27.719026&bboxSR=4326&imageSR=3857&size=400,338&format=png&f=image)](https://www.google.com/maps/search/?api=1&query=27.714526,-82.673638) |
+| Listing photo, Stellar MLS TB8505345 via Redfin (remove before sharing) | Address area is at the center; click to open Google Maps. Map: Esri |
+
+
 MLS# TB8505345, Active | Valuation date 2026-12-29 | Sold lookback 2026-06-29 to 2026-12-29 (6 months)
 
 Related: [[4543 26th Ave S St Petersburg BPO]] · [[2520 Gomaz Way S St Petersburg BPO]]
