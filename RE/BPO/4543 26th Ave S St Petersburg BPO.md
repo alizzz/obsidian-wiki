@@ -52,22 +52,22 @@ Method: [[SWFL BPO Skill]]
 
 ## 1. Subject and record reconciliation
 
-| Field | County PAO | Stellar MLS | Used / note |
-|---|---|---|---|
-| Parcel | 34-31-16-84420-010-0130 | same | 🟢 |
-| Year built | 2025 | 2024 | PAO 🟢 |
-| Heated area | **3,222 sf** (gross 4,099) | 3,111 (gross 4,030) | PAO governs 🟢 |
-| Beds / baths | 17 fixtures; Realist shows 5 full, 1 half | 4 / 5 | 4 / 5 used 🟡 |
-| Pool | yes, 2025, $59,000 new | field says private; **remarks say there is room to add one** | Pool exists (permit, photos 2 and 55-56) 🟢 |
-| Roof | shingle | membrane | Photos fit a low-slope membrane; confirm 🟡 |
-| Garage | 441 sf | 2-car, attached | Rear access from an unpaved alley (photo 57) 🟢 |
-| Lot | 50 x 104, 5,205 sf | same | 🟢 |
-| 2026 just / assessed value | $1,003,392 / $996,826 | | 🟢 |
-| Taxes | 19.8345 mills, about **$19,800 for 2026** | $2,432 (2025, land only) | MLS figure misleads buyers |
-| Owner | Greg 5 LLC, no homestead | same | 🟢 |
-| Last sale | 05/17/2023, $895,000 | | Bought the land for all five homes. Not a subject price |
-| HOA / CDD | | none | 🟡 |
-| Special sale | | **"None"** | Conflicts with the foreclosure record |
+| Field                      | County PAO                                | Stellar MLS                                                  | Used / note                                             |
+| -------------------------- | ----------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------- |
+| Parcel                     | 34-31-16-84420-010-0130                   | same                                                         | 🟢                                                      |
+| Year built                 | 2025                                      | 2024                                                         | PAO 🟢                                                  |
+| Heated area                | **3,222 sf** (gross 4,099)                | 3,111 (gross 4,030)                                          | PAO governs 🟢                                          |
+| Beds / baths               | 17 fixtures; Realist shows 5 full, 1 half | 4 / 5                                                        | 4 / 5 used 🟡                                           |
+| Pool                       | yes, 2025, $59,000 new                    | field says private; **remarks say there is room to add one** | Pool exists (permit, photos 2 and 55-56) 🟢             |
+| Roof                       | shingle                                   | membrane                                                     | Photos fit a low-slope membrane; confirm 🟡             |
+| Garage                     | 441 sf                                    | 2-car, attached                                              | Rear access from an unpaved alley (photo 57) 🟢         |
+| Lot                        | 50 x 104, 5,205 sf                        | same                                                         | 🟢                                                      |
+| 2026 just / assessed value | $1,003,392 / $996,826                     |                                                              | 🟢                                                      |
+| Taxes                      | 19.8345 mills, about **$19,800 for 2026** | $2,432 (2025, land only)                                     | MLS figure misleads buyers                              |
+| Owner                      | Greg 5 LLC, no homestead                  | same                                                         | 🟢                                                      |
+| Last sale                  | 05/17/2023, $895,000                      |                                                              | Bought the land for all five homes. Not a subject price |
+| HOA / CDD                  |                                           | none                                                         | 🟡                                                      |
+| Special sale               |                                           | **"None"**                                                   | Conflicts with the foreclosure record                   |
 
 **Permits (PAO):** new home 23-10001258, issued 03/14/2024, $450,000; pool 25-04002697, 04/25/2025, $63,670. The certificate of occupancy and final inspections were **not checked**.
 
