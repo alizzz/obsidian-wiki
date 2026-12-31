@@ -10,6 +10,7 @@ tags:
   - pinellas
   - HOA
   - zone-AE
+  - 2b-viewed
 ---
 
 # BPO - 3021 59th Ave S, St Petersburg, FL 33712
