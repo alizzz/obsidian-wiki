@@ -10,6 +10,7 @@ tags:
   - Apollo-Beach
   - waterfront
   - active-listing
+  - 2b-viewed
 ---
 
 # BPO: 6517 Solitaire Palm Way, Apollo Beach FL 33572
