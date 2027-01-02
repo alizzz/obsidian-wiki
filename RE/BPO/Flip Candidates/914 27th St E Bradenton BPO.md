@@ -10,16 +10,16 @@ tags: [BPO, limited-BPO, Bradenton, Manatee, REO, flip]
 
 Limited scope: rents, rehab cost, ARV and acquisition price. No STR, trend-line, RPR or snapshot card. Valuation date 2027-01-01.
 
-| Fact | Value |
-|---|---|
-| Status / list price | Active, $300,000 ($107/sf), no price changes |
-| DOM | 30 (listed 2026-12-02) |
-| Sale type | Bank-owned (REO), vacant, no appliances |
-| Home | 3 bed / 2 bath, 2,793 sf heated, built 1981, block, two-story rear |
-| Lot / pool / garage | 20,809 sf (0.48 ac), private caged pool, no garage |
-| HOA / CDD | None / none |
-| Taxes | $7,152 (2026, not homestead); just value $389,700 |
-| Flood | MLS says AE; FEMA map splits the lot AE / X (see Risks) |
+| Fact                | Value                                                              |
+| ------------------- | ------------------------------------------------------------------ |
+| Status / list price | Active, $300,000 ($107/sf), no price changes                       |
+| DOM                 | 30 (listed 2026-12-02)                                             |
+| Sale type           | Bank-owned (REO), vacant, no appliances                            |
+| Home                | 3 bed / 2 bath, 2,793 sf heated, built 1981, block, two-story rear |
+| Lot / pool / garage | 20,809 sf (0.48 ac), private caged pool, no garage                 |
+| HOA / CDD           | None / none                                                        |
+| Taxes               | $7,152 (2026, not homestead); just value $389,700                  |
+| Flood               | MLS says AE; FEMA map splits the lot AE / X (see Risks)            |
 
 ## Bottom line
 
